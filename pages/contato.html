@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o projeto Patinhas do Bem.">
+
+    <title>Contato - Patinhas do Bem</title>
+
+    <link rel="stylesheet" href="../kkk.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Patinhas do Bem</h1>
+        <p>Um lar faz toda a diferença.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="adocao.html">Adoção</a></li>
+            <li><a href="doacoes.html">Doações</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Entre em contato</h2>
+
+            <p>
+                Tem alguma dúvida, deseja ajudar ou demonstrar
+                interesse em adotar um animal?
+                Envie uma mensagem para nossa equipe!
+            </p>
+        </section>
+
+        <section class="formulario">
+
+            <h2>Envie sua mensagem</h2>
+
+            <form onsubmit="alert('Mensagem enviada com sucesso! Este é um formulário demonstrativo.'); return false;">
+
+                <fieldset>
+                    <legend>Seus dados</legend>
+
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="telefone" name="telefone">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Sua mensagem</legend>
+
+                    <label for="assunto">Assunto:</label>
+
+                    <select id="assunto" name="assunto" required>
+                        <option value="">Selecione um assunto</option>
+                        <option value="adocao">Quero adotar</option>
+                        <option value="doacao">Quero doar</option>
+                        <option value="duvida">Dúvidas</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem:</label>
+
+                    <textarea id="mensagem" name="mensagem"
+                        rows="6" placeholder="Escreva sua mensagem..."
+                        required></textarea>
+
+                </fieldset>
+
+                <button type="submit">Enviar mensagem</button>
+
+            </form>
+
+            <p class="aviso">
+                Este formulário é uma simulação escolar.
+                As mensagens não são armazenadas nem enviadas para um servidor.
+            </p>
+
+        </section>
+
+        <section>
+            <h2>Faça parte dessa causa!</h2>
+
+            <p>
+                Toda ajuda faz diferença na vida dos animais.
+                Conheça nossas campanhas, participe dos eventos
+                e ajude a divulgar a adoção responsável.
+            </p>
+
+            <a class="botao" href="eventos.html">Conheça nossos eventos</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Patinhas do Bem</p>
+    </footer>
+
+</body>
+</html>

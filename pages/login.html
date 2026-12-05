@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Área demonstrativa de login do Patinhas do Bem.">
+
+    <title>Login - Patinhas do Bem</title>
+
+    <link rel="stylesheet" href="../kkk.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Patinhas do Bem</h1>
+        <p>Um lar faz toda a diferença.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="adocao.html">Adoção</a></li>
+            <li><a href="doacoes.html">Doações</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="formulario login">
+            <h2>Entrar</h2>
+
+            <p>Faça seu login demonstrativo no Patinhas do Bem.</p>
+
+            <form onsubmit="alert('Login demonstrativo realizado!'); return false;">
+
+                <label for="email-login">E-mail:</label>
+                <input type="email" id="email-login" name="email" required>
+
+                <label for="senha-login">Senha:</label>
+                <input type="password" id="senha-login" name="senha" required>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p class="aviso">
+                Esta área é apenas uma demonstração escolar. Não existe cadastro real.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Patinhas do Bem</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFF9F6;
+    color: #5A3D45;
+}
+
+/* cabeçalho */
+
+header {
+    background-color: #F8D7DE;
+    color: #5A3D45;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #C95F75;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #5A3D45;
+}
+
+/* menu*/
+
+nav {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #F8D7DE;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 15px;
+}
+
+nav a {
+    color: #5A3D45;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C95F75;
+}
+
+/* conteudo principal*/
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* seção */
+
+section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #F8D7DE;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #C95F75;
+}
+
+section p {
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* imagem dos cachorros */
+
+section img {
+    width: 100%;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+
+/* rodape */
+
+footer {
+    background-color: #F8D7DE;
+    color: #5A3D45;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #5A3D45;
+}
+
+/* formas de ajudar */
+
+.ajudar {
+    margin-top: 25px;
+}
+
+
+.ajudar ul {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+/* fotos dos animais na página de adoção */
+
+.animais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.animais h2 {
+    grid-column: 1 / -1;
+}
+
+.animais article {
+    text-align: center;
+    border: 1px solid #F8D7DE;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.animais article img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0 0 15px;
+}
+
+.animais article h3 {
+    color: #C95F75;
+    margin-bottom: 10px;
+}
+
+.animais article p {
+    text-align: center;
+}
+
+/* destaque da pagina de doacoes */
+
+.destaque-doacoes {
+    background-color: #FCE8ED;
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 25px;
+}
+
+.destaque-doacoes h2 {
+    font-size: 28px;
+}
+
+.destaque-doacoes p {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ajustes para completar o projeto */
+
+nav > a {
+    display: inline-block;
+    padding: 15px;
+    color: #5A3D45;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav > a:hover {
+    color: #C95F75;
+}
+
+.formulario {
+    margin-top: 25px;
+}
+
+.formulario fieldset {
+    border: 1px solid #F8D7DE;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario legend {
+    color: #C95F75;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.formulario label {
+    display: block;
+    margin: 12px 0 8px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="password"],
+.formulario input[type="number"],
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #F8D7DE;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.formulario input[type="checkbox"],
+.formulario input[type="radio"] {
+    margin-right: 8px;
+}
+
+.formulario button,
+.botao {
+    display: inline-block;
+    background-color: #C95F75;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.formulario button:hover,
+.botao:hover {
+    background-color: #A94760;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+section ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.eventos article:hover,
+.animais article:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+.aviso {
+    background-color: #FCE8ED;
+    border-left: 5px solid #C95F75;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.login {
+    max-width: 550px;
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav li {
+        margin: 10px;
+    }
+
+    .animais,
+    .eventos {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 94%;
+        padding: 20px 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}

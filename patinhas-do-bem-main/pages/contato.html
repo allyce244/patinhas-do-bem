@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com o projeto Patinhas do Bem.">
+    
+    <title>Contato - Patinhas do Bem</title>
+
+    <link rel="stylesheet" href="../kkk.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Patinhas do Bem</h1>
+        <p>Um lar faz toda a diferença.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="adocao.html">Adoção</a></li>
+            <li><a href="doacoes.html">Doações</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Entre em contato</h2>
+
+            <p>
+                Tem alguma dúvida, sugestão ou deseja ajudar nossos animais?
+                Preencha o formulário abaixo. Sua participação é muito importante!
+            </p>
+        </section>
+
+        <section class="formulario">
+
+            <h2>Envie sua mensagem</h2>
+
+            <form>
+
+                <fieldset>
+                    <legend>Seus dados</legend>
+
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tipo de contato</legend>
+
+                    <label for="tipo">Qual é o motivo do contato?</label>
+
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="adocao">Adoção</option>
+                        <option value="doacao">Doação</option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="sugestao">Sugestão</option>
+                    </select>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Como deseja ajudar?</legend>
+
+                    <label>
+                        <input type="checkbox" name="ajuda" value="doacao">
+                        Fazer uma doação
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="ajuda" value="adocao">
+                        Adotar um animal
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="ajuda" value="divulgacao">
+                        Divulgar nosso projeto
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você já conhece nosso projeto?</legend>
+
+                    <label>
+                        <input type="radio" name="conhece" value="sim" required>
+                        Sim
+                    </label>
+
+                    <label>
+                        <input type="radio" name="conhece" value="nao">
+                        Não
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Sua mensagem</legend>
+
+                    <label for="mensagem">Escreva sua mensagem:</label>
+
+                    <textarea id="mensagem" name="mensagem"
+                        rows="5" required></textarea>
+
+                </fieldset>
+
+                <button type="submit">Enviar mensagem</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Patinhas do Bem</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doações patinhas do bem</title>
+    <link rel="stylesheet" href="../kkk.css">
+</head>
+<body>
+    <main>
+        
+<header>
+    <h1>Patinhas do Bem</h1>
+    <p>Um lar faz toda a diferença.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="adocao.html">Adoção</a></li>
+        <li><a href="doacoes.html">Doações</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</nav>
+
+
+    <section class="destaque-doacoes">
+        <h2>Ajude nossos animais</h2>
+
+        <p>
+            Sua contribuição ajuda a manter nossos animais
+            alimentados, saudáveis e protegidos.
+        </p>
+    </section>
+
+    
+    <section>
+        <h2>Como você pode ajudar?</h2>
+
+    <p>Você pode contribuir de diferentes maneiras:</p>
+
+      <ul>
+        <li>Doando ração;</li>
+        <li>Doando medicamentos;</li>
+        <li>Contribuindo com valores em dinheiro.</li>
+      </ul>
+    </section>
+
+    
+    <section>  
+        <h2>Para onde vão as doações?</h2>
+
+    <p>
+        Todas as contribuições são utilizadas para ajudar
+        nos cuidados com os animais, incluindo alimentação,
+        higiene e atendimento veterinário.
+    </p>
+    </section>
+
+
+    <section>
+    <h2>Materiais que aceitamos</h2>
+
+    <p>Além de dinheiro, você também pode ajudar doando:</p>
+
+       <ul>
+          <li>Ração para cães e gatos;</li>
+          <li>Cobertores e mantinhas;</li>
+          <li>Caminhas para animais;</li>
+          <li>Brinquedos;</li>
+          <li>Produtos de higiene.</li>
+       </ul>
+    </section>
+
+<section class="formulario">
+    <h2>Formulário de doação</h2>
+
+    <p>Preencha seus dados para demonstrar interesse em ajudar.</p>
+
+    <form onsubmit="alert('Formulário enviado! Esta é uma demonstração do projeto.'); return false;">
+
+        <fieldset>
+            <legend>Seus dados</legend>
+
+            <label for="nome-doacao">Nome:</label>
+            <input type="text" id="nome-doacao" name="nome" required>
+
+            <label for="email-doacao">E-mail:</label>
+            <input type="email" id="email-doacao" name="email" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Como deseja ajudar?</legend>
+
+            <label for="tipo-doacao">Tipo de doação:</label>
+            <select id="tipo-doacao" name="tipo" required>
+                <option value="">Selecione</option>
+                <option value="racao">Ração</option>
+                <option value="cobertores">Cobertores e mantinhas</option>
+                <option value="brinquedos">Brinquedos</option>
+                <option value="higiene">Produtos de higiene</option>
+                <option value="dinheiro">Valor em dinheiro</option>
+            </select>
+
+            <label for="valor-doacao">Valor (se desejar doar dinheiro):</label>
+            <input type="number" id="valor-doacao" name="valor" min="1">
+
+            <label for="mensagem-doacao">Mensagem:</label>
+            <textarea id="mensagem-doacao" name="mensagem" rows="4"></textarea>
+        </fieldset>
+
+        <button type="submit">Enviar doação</button>
+    </form>
+
+    <p class="aviso">
+        Este formulário é demonstrativo e não realiza cobranças nem pagamentos.
+    </p>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 - Patinhas do Bem</p>
+</footer>
+
+</body>
+</html>
